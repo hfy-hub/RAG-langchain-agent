@@ -1,0 +1,21 @@
+2026-04-06 19:31:17,063 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-06 19:31:17,063 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 扫地机器人有哪些主要功能
+2026-04-06 19:31:19,405 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-06 19:31:19,407 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人的主要功能有哪些'}
+2026-04-06 19:31:22,001 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-06 19:31:22,758 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-06 19:31:22,760 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人的主要功能包括自动清扫地面、吸尘、避障、自动回充以及部分型号支持拖地和智能路径规划。
+2026-04-06 19:31:55,628 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-06 19:31:55,630 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 芜湖今天天气如何
+2026-04-06 19:31:57,482 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-04-06 19:31:57,482 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '芜湖'}
+2026-04-06 19:31:57,483 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-04-06 19:31:58,259 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-06 19:31:58,259 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市芜湖天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-04-06 19:32:28,303 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-06 19:32:28,303 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 扫地机器人无法正常充电 该怎么处理
+2026-04-06 19:32:30,396 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-06 19:32:30,396 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人无法正常充电 故障处理'}
+2026-04-06 19:32:34,210 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-06 19:32:35,978 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-06 19:32:35,978 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 扫地机器人无法正常充电时，可按以下步骤排查处理：检查充电座是否通电、电源线是否连接牢固；清洁充电触点，确保无灰尘或异物阻挡；确认机器人是否正确对准并接触充电座；尝试重启机器人或恢复出厂设置；若仍无法充电，建议联系售后维修。
